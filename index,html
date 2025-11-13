@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blaze’s Game Hub</title>
+    <style>
+        body {
+            background-color: #0d0d0d;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+        }
+        header {
+            padding: 30px;
+            font-size: 2em;
+            font-weight: bold;
+            background: #181818;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        .game-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+        .game {
+            background: #202020;
+            border-radius: 12px;
+            padding: 15px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.4);
+            transition: 0.3s;
+        }
+        .game:hover {
+            transform: scale(1.03);
+        }
+        iframe {
+            width: 100%;
+            height: 320px;
+            border: none;
+            border-radius: 8px;
+            background: #111;
+        }
+        h2 {
+            margin: 15px 0 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>🎮 Blaze’s Game Hub</header>
+
+    <div class="game-grid">
+        <!-- Example Game 1 -->
+        <div class="game">
+            <h2>Cube Runner</h2>
+            <iframe src="games/cuberunner/index.html"></iframe>
+        </div>
+
+        <!-- Example Game 2 -->
+        <div class="game">
+            <h2>Space Shooter</h2>
+            <iframe src="games/spaceshooter/index.html"></iframe>
+        </div>
+    </div>
+
+    <p>⚡ Add your own games by creating folders inside <b>/games/</b>!</p>
+</body>
+</html>
